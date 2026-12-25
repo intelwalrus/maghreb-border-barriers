@@ -18,6 +18,8 @@ Claude traced the lines from free Sentinel-2 images (2016 to 2026) and Landsat i
 
 "First seen" is the first image, or range of images, that shows the line. "Last seen absent" is the last clear image without it. Digging may have started any time between the two.
 
+The period groups are for coloring the map. A stretch built in stages, or with a reported finish date, is grouped by when most of it was built, so check "First seen" for the details.
+
 ## Limits
 
 - Positions are approximate, good to roughly 10 to 200 m.
